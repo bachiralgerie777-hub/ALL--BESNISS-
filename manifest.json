@@ -1,0 +1,85 @@
+{
+  "name": "نظام نقاط البيع الاحترافي - Professional POS",
+  "short_name": "POS Pro",
+  "description": "نظام نقاط بيع احترافي يعمل بدون إنترنت مع مزامنة تلقائية",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#6366f1",
+  "lang": "ar",
+  "dir": "rtl",
+  "categories": ["business", "productivity", "finance"],
+  "icons": [
+    {
+      "src": "icons/icon-72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-152.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "نقطة البيع",
+      "short_name": "كاشير",
+      "description": "شاشة الكاشير السريعة",
+      "url": "./index.html#pos",
+      "icons": [{"src": "icons/pos-96.png", "sizes": "96x96"}]
+    },
+    {
+      "name": "المنتجات",
+      "short_name": "منتجات",
+      "url": "./index.html#products",
+      "icons": [{"src": "icons/products-96.png", "sizes": "96x96"}]
+    },
+    {
+      "name": "التقارير",
+      "short_name": "تقارير",
+      "url": "./index.html#reports",
+      "icons": [{"src": "icons/reports-96.png", "sizes": "96x96"}]
+    }
+  ]
+}
